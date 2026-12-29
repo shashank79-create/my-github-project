@@ -1,3 +1,3 @@
 Git practice - Shashank
-Learning to track changes with Git
+Second line changed on feature-A
 I want to keep this line
